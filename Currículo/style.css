@@ -1,0 +1,25 @@
+header {
+    background: lightgreen;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: auto;
+    padding: 2px 0 0 20px;
+    text-align: center;
+    border: 1px solid;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(lightgrey);
+    text-align: justify;
+    border: 1px solid;
+}
+
+img {
+    border-radius: 20%;
+    border: 2px solid;
+}
+
+.container {
+    border: 1px solid;
+
+}
